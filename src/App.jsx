@@ -102,8 +102,6 @@ const Button = styled.button`
   border: none;
   color: ${(props) => props.color};
   background-color: white;
-  cursor: pointer;
-  transition: 0.2s;
 
   &:active {
     background-color: inherit;
